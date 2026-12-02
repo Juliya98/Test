@@ -36,7 +36,12 @@
     .about{background:var(--ink);color:var(--bg)}.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}.about .eyebrow{color:#aaa2a6}.about h2{font-size:clamp(48px,5.5vw,76px);line-height:1.05;letter-spacing:-.035em;font-weight:400;margin:12px 0 0}.about h2 span{color:#c0a7b1}.about-copy{font-size:16px;line-height:1.8;color:#d1cbce}.about-copy p{margin:0 0 20px}.about-copy strong{color:var(--white);font-weight:600}.quote{margin-top:36px;padding-top:22px;border-top:1px solid rgba(255,255,255,.18);font-family:Georgia,"Times New Roman",serif;font-size:25px;line-height:1.35;color:#eadfe3}
     .formats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.format{background:var(--surface);border:1px solid var(--line);border-radius:21px;padding:24px;min-height:245px;display:flex;flex-direction:column}.format .num{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}.format h3{font-weight:400;font-size:28px;line-height:1.2;margin:auto 0 10px}.format p{font-size:12px;line-height:1.65;color:var(--muted);margin:0}
     .contact{background:var(--surface2);padding:100px 0 34px}.contact-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:45px;align-items:end}.contact h2{font-size:clamp(48px,5.8vw,82px);font-weight:400;line-height:1.02;letter-spacing:-.04em;margin:12px 0 0}.contact-side p{font-size:15px;line-height:1.75;color:var(--muted);margin:0 0 22px;max-width:470px}.contacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.contact-link{min-height:52px;display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border:1px solid var(--ink);border-radius:16px;font-size:12px;font-weight:700}.contact-icon{width:30px;height:30px;flex:0 0 auto;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.09)}.contact-icon svg{width:16px;height:16px;display:block;fill:currentColor}.contact-label{min-width:0}.contact-label small{display:block;margin-bottom:2px;font-size:8px;line-height:1.1;letter-spacing:.13em;text-transform:uppercase;opacity:.62}.contact-label span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}footer{margin-top:85px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-    .modal{position:fixed;inset:0;z-index:100;background:rgba(18,17,18,.86);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:18px}.modal.open{display:flex}.modal-card{width:min(460px,100%);max-height:94vh;background:#171617;border-radius:24px;overflow:hidden;box-shadow:0 24px 80px rgba(0,0,0,.38)}.modal-top{height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 15px;color:white;border-bottom:1px solid rgba(255,255,255,.1)}.modal-top strong{font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px}.close{border:1px solid rgba(255,255,255,.24);background:transparent;color:white;border-radius:999px;padding:7px 10px;font-size:10px;cursor:pointer}.modal video,.modal iframe{display:block;width:100%;max-height:calc(94vh - 52px);background:#000;aspect-ratio:9/16;object-fit:contain;border:0}.modal iframe[hidden],.modal video[hidden]{display:none}
+    .modal{position:fixed;inset:0;z-index:100;background:rgba(18,17,18,.86);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:18px}.modal.open{display:flex}.modal-card{width:min(460px,100%);max-height:94vh;background:#171617;border-radius:24px;overflow:hidden;box-shadow:0 24px 80px rgba(0,0,0,.38)}.modal-top{height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 15px;color:white;border-bottom:1px solid rgba(255,255,255,.1)}.modal-top strong{font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px}.close{border:1px solid rgba(255,255,255,.24);background:transparent;color:white;border-radius:999px;padding:7px 10px;font-size:10px;cursor:pointer}.modal video{display:block;width:100%;max-height:calc(94vh - 52px);background:#000;aspect-ratio:9/16;object-fit:contain;border:0}
+    .modal-top strong{flex:1;min-width:0}
+    .modal-source{flex:none;color:var(--white);font-size:11px;text-decoration:underline;text-underline-offset:3px;margin-right:12px}
+    .modal-stage{position:relative}
+    .video-error{position:absolute;inset:0;display:grid;align-content:center;justify-items:center;gap:12px;padding:20px;text-align:center;background:rgba(23,22,23,.9);color:white;font-size:14px}
+    .video-error[hidden]{display:none}
     @media(max-width:980px){.hero-grid,.section-top,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-copy{padding-top:0}.hero-photo{width:min(100%,620px);max-height:none;justify-self:start}.portfolio{grid-template-columns:repeat(3,1fr)}.formats-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}.contacts{grid-template-columns:1fr}}
     @media(max-width:720px){.wrap{width:min(100% - 28px,1220px)}nav{height:62px}.nav-links{display:none}.brand{font-size:11px}.hero{padding:31px 0 28px}.hero h1{font-size:46px}.hero-lead{font-size:16px}.hero-photo{border-radius:22px}section.content{padding:70px 0}.section-top h2{font-size:45px}.portfolio{grid-template-columns:repeat(2,1fr);gap:10px}.work{border-radius:16px}.work-copy{left:12px;right:12px;bottom:12px}.work-copy h3{font-size:18px}.work-copy p{display:none}.play{top:10px;right:10px;height:32px;min-width:32px;padding:0 9px;font-size:9px}.about h2,.contact h2{font-size:46px}.about-copy{font-size:16px}.formats-grid{grid-template-columns:1fr}.format{min-height:210px}footer{margin-top:60px;flex-direction:column;gap:8px}.contact{padding-top:75px}}
     @media(max-width:420px){.hero h1{font-size:40px}.work-copy h3{font-size:16px}}
@@ -196,21 +201,56 @@
     <div class="divider"></div>
     <section class="content portfolio-section" id="works"><div class="wrap portfolio-shell">
       <div class="portfolio-kicker"><span>01 / ПОРТФОЛИО</span><span>UGC-ВИДЕО</span></div>
-      <div class="section-top portfolio-heading"><div><h2>Лучше <span>покажу.</span></h2></div><p>10 готовых работ. Выберите формат подачи или смотрите все ролики. В одной работе могут сочетаться несколько форматов.</p></div>
-      <div class="portfolio-toolbar"><div class="filters" aria-label="Формат ролика"><button class="filter active" data-filter="all" type="button" aria-pressed="true">Все <span>10</span></button><button class="filter" data-filter="talk" type="button" aria-pressed="false">Разговорные <span>4</span></button><button class="filter" data-filter="demo" type="button" aria-pressed="false">Демонстрация <span>5</span></button><button class="filter" data-filter="green" type="button" aria-pressed="false">Green screen <span>3</span></button><button class="filter" data-filter="tryon" type="button" aria-pressed="false">Примерка <span>2</span></button></div><div class="portfolio-hint">НАЖМИТЕ НА ОБЛОЖКУ, ЧТОБЫ ПОСМОТРЕТЬ</div></div>
+      <div class="section-top portfolio-heading"><div><h2>Лучше <span>покажу.</span></h2></div><p>15 готовых работ. Выберите формат подачи или смотрите все ролики. В одной работе могут сочетаться несколько форматов.</p></div>
+      <div class="portfolio-toolbar"><div class="filters" aria-label="Формат ролика"><button class="filter active" data-filter="all" type="button" aria-pressed="true">Все <span>15</span></button><button class="filter" data-filter="talk" type="button" aria-pressed="false">Разговорные <span>6</span></button><button class="filter" data-filter="demo" type="button" aria-pressed="false">Демонстрация <span>9</span></button><button class="filter" data-filter="green" type="button" aria-pressed="false">Green screen <span>3</span></button><button class="filter" data-filter="tryon" type="button" aria-pressed="false">Примерка <span>2</span></button><button class="filter" data-filter="backstage" type="button" aria-pressed="false">Бэкстейдж <span>1</span></button></div><div class="portfolio-hint">НАЖМИТЕ НА ОБЛОЖКУ, ЧТОБЫ ПОСМОТРЕТЬ</div></div>
       <div class="portfolio" id="portfolioGrid">
-      <div class="work" data-formats="demo" role="button" tabindex="0" aria-label="Смотреть: Почему я всегда наношу базу перед тональным" data-title="Почему я всегда наношу базу перед тональным" data-rutube="https://rutube.ru/play/embed/cbad7d1f2b4adcdf75e29c921c308741/?p=C0FlKo0wAOYf9dzasLTCbg"><img class="work-preview" src="./assets/images/covers/work-04.webp" alt="Обложка ролика 4" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span></div>
-      <div class="work" data-formats="demo" role="button" tabindex="0" aria-label="Смотреть: Отпуск закончился — следы загара остались" data-title="Отпуск закончился — следы загара остались" data-rutube="https://rutube.ru/play/embed/5180bb1913e6b9772c95f10f1e8ca6e8/"><img class="work-preview" src="./assets/images/covers/work-05.webp" alt="Обложка ролика 5" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span></div>
-      <div class="work" data-formats="demo" role="button" tabindex="0" aria-label="Смотреть: 3 вещи, которые я делаю ради гладких ног" data-title="3 вещи, которые я делаю ради гладких ног" data-rutube="https://rutube.ru/play/embed/17fd373148246abc58d1d5091e5ed22e/?p=eE3deMrVFoolAgVlloYFJw"><img class="work-preview" src="./assets/images/covers/work-06.webp" alt="Обложка ролика 6" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span></div>
-      <div class="work" data-formats="demo" role="button" tabindex="0" aria-label="Смотреть: 5 привычек для более свежего лица утром" data-title="5 привычек для более свежего лица утром" data-rutube="https://rutube.ru/play/embed/2f17308fbf25bb1d5735ccb474fbe911/?p=p5Dxt2GIG0vt4d2sfKWZLg"><img class="work-preview" src="./assets/images/covers/work-07.webp" alt="Обложка ролика 7" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span></div>
-      <div class="work" data-formats="talk green" role="button" tabindex="0" aria-label="Смотреть: Как выбрать хорошую пилинг-варежку" data-title="Как выбрать хорошую пилинг-варежку" data-rutube="https://rutube.ru/play/embed/93f77c92b99a576ad383d976c2b2f9a5/?p=0wKU6qGaRo3g_2z6CkBLsA"><img class="work-preview" src="./assets/images/covers/work-08.webp" alt="Обложка ролика 8" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span></div>
-      <div class="work" data-formats="demo" role="button" tabindex="0" aria-label="Смотреть: Мой вечерний уход перед сном" data-title="Мой вечерний уход перед сном" data-rutube="https://rutube.ru/play/embed/297e7fcb9e56d4cfbb11487f30a20c34/?p=2WszvBf0gFEphQHsXWgPBg"><img class="work-preview" src="./assets/images/covers/work-14.webp" alt="Обложка ролика 14" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span></div>
-      <div class="work" data-formats="talk green tryon" role="button" tabindex="0" aria-label="Смотреть: Попросила ИИ собрать мне образ" data-title="Попросила ИИ собрать мне образ" data-rutube="https://rutube.ru/play/embed/9828cde524b1b0261eb19ab522201d8f/?p=udRqinuJ8rY-y6FYyDX15g"><img class="work-preview" src="./assets/images/covers/work-15.webp" alt="Обложка ролика 15" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span></div>
-      <div class="work" data-formats="talk green tryon" role="button" tabindex="0" aria-label="Смотреть: Я не принцесса в платье — я принцесса в кроссовках" data-title="Я не принцесса в платье — я принцесса в кроссовках" data-rutube="https://rutube.ru/play/embed/5b86d4acf6c2f2fba4079009bd7011fd/?p=qlDqtMKFRkW8b9upnPkMVQ"><img class="work-preview" src="./assets/images/covers/work-16.webp" alt="Обложка ролика 16" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span></div>
-      <div class="work" data-formats="talk" role="button" tabindex="0" aria-label="Смотреть: Проверяю тоник: с ним и без него" data-title="Проверяю тоник: с ним и без него" data-rutube="https://rutube.ru/play/embed/dfa0292e0af6a52f954fcbb8290ee6c4/?p=DFMvGNp0ad68knwpMC5flw"><img class="work-preview" src="./assets/images/covers/work-17.webp" alt="Обложка ролика 17" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span></div>
-      <div class="work" data-formats="" role="button" tabindex="0" aria-label="Смотреть: Почему комбинированной коже тоже нужно увлажнение" data-title="Почему комбинированной коже тоже нужно увлажнение" data-rutube="https://rutube.ru/play/embed/dae9f1a028c6ba15f34b77730eb41a17/?p=ECeTQAMK4v-3R-rfkzvxoQ"><img class="work-preview" src="./assets/images/covers/work-18.webp" alt="Обложка ролика 18" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span></div>
+      <a class="work" data-formats="demo" href="https://rutube.ru/shorts/5770435e34721e92132e33ff6f89dc19/" data-video="./assets/videos/work-19.mp4" data-title="morning routine" aria-label="Смотреть: morning routine" aria-haspopup="dialog">
+        <img class="work-preview" src="./assets/images/covers/work-19.webp" alt="" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span>
+      </a>
+      <a class="work" data-formats="talk demo" href="https://rutube.ru/shorts/a2e8772b398bc08ae8254646401706f8/" data-video="./assets/videos/work-20.mp4" data-title="А вы знали, что существует розовая вода?" aria-label="Смотреть: А вы знали, что существует розовая вода?" aria-haspopup="dialog">
+        <img class="work-preview" src="./assets/images/covers/work-20.webp" alt="" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span>
+      </a>
+      <a class="work" data-formats="demo" href="https://rutube.ru/shorts/02068503174d1052435cdf6ebdc50d3a/" data-video="./assets/videos/work-21.mp4" data-title="Не дави черные точки!" aria-label="Смотреть: Не дави черные точки!" aria-haspopup="dialog">
+        <img class="work-preview" src="./assets/images/covers/work-21.webp" alt="" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span>
+      </a>
+      <a class="work" data-formats="backstage" href="https://rutube.ru/shorts/a515fc6da30d9ad913506a3440229f5a/" data-video="./assets/videos/work-22.mp4" data-title="Будни креатора" aria-label="Смотреть: Будни креатора" aria-haspopup="dialog">
+        <img class="work-preview" src="./assets/images/covers/work-22.webp" alt="" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span>
+      </a>
+      <a class="work" data-formats="talk demo" href="https://rutube.ru/shorts/18fa8c0606f812a57bdabcdc536655a8/" data-video="./assets/videos/work-23.mp4" data-title="Лайфхак для глаз" aria-label="Смотреть: Лайфхак для глаз" aria-haspopup="dialog">
+        <img class="work-preview" src="./assets/images/covers/work-23.webp" alt="" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span>
+      </a>
+      <a class="work" data-formats="demo" href="https://rutube.ru/video/private/cbad7d1f2b4adcdf75e29c921c308741/?p=C0FlKo0wAOYf9dzasLTCbg" data-video="./assets/videos/work-04.mp4" data-title="Почему я всегда наношу базу перед тональным" aria-label="Смотреть: Почему я всегда наношу базу перед тональным" aria-haspopup="dialog">
+        <img class="work-preview" src="./assets/images/covers/work-04.webp" alt="" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span>
+      </a>
+      <a class="work" data-formats="demo" href="https://rutube.ru/video/5180bb1913e6b9772c95f10f1e8ca6e8/" data-video="./assets/videos/work-05.mp4" data-title="Отпуск закончился — следы загара остались" aria-label="Смотреть: Отпуск закончился — следы загара остались" aria-haspopup="dialog">
+        <img class="work-preview" src="./assets/images/covers/work-05.webp" alt="" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span>
+      </a>
+      <a class="work" data-formats="demo" href="https://rutube.ru/video/private/17fd373148246abc58d1d5091e5ed22e/?p=eE3deMrVFoolAgVlloYFJw" data-video="./assets/videos/work-06.mp4" data-title="3 вещи, которые я делаю ради гладких ног" aria-label="Смотреть: 3 вещи, которые я делаю ради гладких ног" aria-haspopup="dialog">
+        <img class="work-preview" src="./assets/images/covers/work-06.webp" alt="" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span>
+      </a>
+      <a class="work" data-formats="demo" href="https://rutube.ru/video/private/2f17308fbf25bb1d5735ccb474fbe911/?p=p5Dxt2GIG0vt4d2sfKWZLg" data-video="./assets/videos/work-07.mp4" data-title="5 привычек для более свежего лица утром" aria-label="Смотреть: 5 привычек для более свежего лица утром" aria-haspopup="dialog">
+        <img class="work-preview" src="./assets/images/covers/work-07.webp" alt="" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span>
+      </a>
+      <a class="work" data-formats="talk green" href="https://rutube.ru/video/private/93f77c92b99a576ad383d976c2b2f9a5/?p=0wKU6qGaRo3g_2z6CkBLsA" data-video="./assets/videos/work-08.mp4" data-title="Как выбрать хорошую пилинг-варежку" aria-label="Смотреть: Как выбрать хорошую пилинг-варежку" aria-haspopup="dialog">
+        <img class="work-preview" src="./assets/images/covers/work-08.webp" alt="" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span>
+      </a>
+      <a class="work" data-formats="demo" href="https://rutube.ru/video/private/297e7fcb9e56d4cfbb11487f30a20c34/?p=2WszvBf0gFEphQHsXWgPBg" data-video="./assets/videos/work-14.mp4" data-title="Мой вечерний уход перед сном" aria-label="Смотреть: Мой вечерний уход перед сном" aria-haspopup="dialog">
+        <img class="work-preview" src="./assets/images/covers/work-14.webp" alt="" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span>
+      </a>
+      <a class="work" data-formats="talk green tryon" href="https://rutube.ru/video/private/9828cde524b1b0261eb19ab522201d8f/?p=udRqinuJ8rY-y6FYyDX15g" data-video="./assets/videos/work-15.mp4" data-title="Попросила ИИ собрать мне образ" aria-label="Смотреть: Попросила ИИ собрать мне образ" aria-haspopup="dialog">
+        <img class="work-preview" src="./assets/images/covers/work-15.webp" alt="" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span>
+      </a>
+      <a class="work" data-formats="talk green tryon" href="https://rutube.ru/shorts/3da6ace97ae0ce24a5fad1987d4f87d5/" data-video="./assets/videos/work-16.mp4" data-title="Я не принцесса в платье — я принцесса в кроссовках" aria-label="Смотреть: Я не принцесса в платье — я принцесса в кроссовках" aria-haspopup="dialog">
+        <img class="work-preview" src="./assets/images/covers/work-16.webp" alt="" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span>
+      </a>
+      <a class="work" data-formats="talk" href="https://rutube.ru/video/private/dfa0292e0af6a52f954fcbb8290ee6c4/?p=DFMvGNp0ad68knwpMC5flw" data-video="./assets/videos/work-17.mp4" data-title="Проверяю тоник: с ним и без него" aria-label="Смотреть: Проверяю тоник: с ним и без него" aria-haspopup="dialog">
+        <img class="work-preview" src="./assets/images/covers/work-17.webp" alt="" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span>
+      </a>
+      <a class="work" data-formats="" href="https://rutube.ru/video/private/dae9f1a028c6ba15f34b77730eb41a17/?p=ECeTQAMK4v-3R-rfkzvxoQ" data-video="./assets/videos/work-18.mp4" data-title="Почему комбинированной коже тоже нужно увлажнение" aria-label="Смотреть: Почему комбинированной коже тоже нужно увлажнение" aria-haspopup="dialog">
+        <img class="work-preview" src="./assets/images/covers/work-18.webp" alt="" width="480" height="853" loading="lazy" decoding="async" fetchpriority="low"><span class="play">Смотреть</span>
+      </a>
       </div>
-      <div class="portfolio-more" id="portfolioMore"><button class="show-more" id="showMoreWorks" type="button" aria-controls="portfolioGrid" aria-expanded="false">Показать ещё 4</button></div>
+      <div class="portfolio-more" id="portfolioMore"><button class="show-more" id="showMoreWorks" type="button" aria-controls="portfolioGrid" aria-expanded="false">Показать ещё 9</button></div>
     </div></section>
     <section class="content about" id="about"><div class="wrap about-shell">
       <div class="about-kicker"><span>02 / ОБО МНЕ</span><span>UGC-КРЕАТОР С СИСТЕМНЫМ ПОДХОДОМ</span></div>
@@ -262,7 +302,22 @@
       <footer><span>© 2026 YULIA / UGC</span><span>Fashion & Beauty · Верхний Тагил</span></footer>
     </div></section>
   </main>
-  <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Просмотр ролика"><div class="modal-card"><div class="modal-top"><strong id="modalTitle">UGC</strong><button class="close" id="closeModal" type="button">Закрыть ✕</button></div><iframe id="rutubePlayer" title="Rutube-плеер" allow="clipboard-write; autoplay" allowfullscreen hidden></iframe><video id="modalVideo" controls playsinline preload="metadata" hidden></video></div></div>
+  <div class="modal" id="videoModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-top">
+        <strong id="modalTitle">Просмотр ролика</strong>
+        <a class="modal-source" id="originalVideo" target="_blank" rel="noopener noreferrer">На RUTUBE ↗</a>
+        <button class="close" id="closeModal" type="button">Закрыть ✕</button>
+      </div>
+      <div class="modal-stage">
+        <video id="modalVideo" controls playsinline preload="none" aria-labelledby="modalTitle"></video>
+        <div class="video-error" id="videoError" role="status" hidden>
+          <span>Не удалось загрузить видео.</span>
+          <button class="close" id="retryVideo" type="button">Повторить</button>
+        </div>
+      </div>
+    </div>
+  </div>
   <script>
     const filters=[...document.querySelectorAll('.filter')];
     const works=[...document.querySelectorAll('.work')];
@@ -272,10 +327,74 @@
     function renderWorks(){const matching=works.filter(card=>currentFilter==='all'||(card.dataset.formats||'').split(' ').includes(currentFilter));const canExpand=matching.length>6;const isExpanded=canExpand&&expandedFilters[currentFilter];works.forEach(card=>{const position=matching.indexOf(card);card.hidden=position===-1||(!isExpanded&&position>=6)});moreWrap.hidden=!canExpand;if(canExpand){moreBtn.textContent=isExpanded?'Свернуть':`Показать ещё ${matching.length-6}`;moreBtn.setAttribute('aria-expanded',String(isExpanded))}}
     filters.forEach(btn=>btn.addEventListener('click',()=>{filters.forEach(x=>{x.classList.remove('active');x.setAttribute('aria-pressed','false')});btn.classList.add('active');btn.setAttribute('aria-pressed','true');currentFilter=btn.dataset.filter;renderWorks()}));
     moreBtn.addEventListener('click',()=>{expandedFilters[currentFilter]=!expandedFilters[currentFilter];renderWorks()});
-    const modal=document.getElementById('videoModal'),video=document.getElementById('modalVideo'),rutube=document.getElementById('rutubePlayer'),title=document.getElementById('modalTitle'),closeBtn=document.getElementById('closeModal');
-    function openVideo(card){title.textContent=card.dataset.title||'UGC';const rutubeUrl=card.dataset.rutube;if(rutubeUrl){video.pause();video.hidden=true;rutube.hidden=false;rutube.src=rutubeUrl+(rutubeUrl.includes('?')?'&':'?')+'autoplay=1'}else{rutube.hidden=true;video.hidden=false;video.src=new URL(card.dataset.video,document.baseURI).href;video.poster=new URL(card.dataset.poster,document.baseURI).href;video.load()}modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.classList.add('modal-open');if(!rutubeUrl)video.play().catch(()=>{});}
-    function closeVideo(){video.pause();video.removeAttribute('src');video.removeAttribute('poster');video.load();rutube.removeAttribute('src');rutube.hidden=true;video.hidden=true;modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.classList.remove('modal-open');}
-    works.forEach(card=>{card.addEventListener('click',()=>openVideo(card));card.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openVideo(card)}})});closeBtn.addEventListener('click',closeVideo);modal.addEventListener('click',e=>{if(e.target===modal)closeVideo()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closeVideo()});
+    const modal = document.getElementById('videoModal');
+    const video = document.getElementById('modalVideo');
+    const title = document.getElementById('modalTitle');
+    const original = document.getElementById('originalVideo');
+    const errorPanel = document.getElementById('videoError');
+    const closeButton = document.getElementById('closeModal');
+    let activeCard = null;
+
+    function startVideo() {
+      const card = activeCard;
+      errorPanel.hidden = true;
+      video.src = card.dataset.video;
+      video.play().catch(error => {
+        if (error.name !== 'NotAllowedError' && error.name !== 'AbortError' && activeCard === card) {
+          errorPanel.hidden = false;
+        }
+      });
+    }
+
+    function openVideo(card) {
+      activeCard = card;
+      title.textContent = card.dataset.title;
+      original.href = card.href;
+      video.poster = card.querySelector('img').src;
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('modal-open');
+      closeButton.focus({preventScroll: true});
+      startVideo();
+    }
+
+    function closeVideo() {
+      const opener = activeCard;
+      activeCard = null;
+      video.pause();
+      video.removeAttribute('src');
+      video.removeAttribute('poster');
+      video.load();
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('modal-open');
+      opener.focus({preventScroll: true});
+    }
+
+    for (const card of works) {
+      card.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        openVideo(card);
+      });
+      card.addEventListener('keydown', event => {
+        if (event.key === ' ') {
+          event.preventDefault();
+          if (!event.repeat) openVideo(card);
+        }
+      });
+    }
+    video.addEventListener('error', () => {
+      if (activeCard && video.error) errorPanel.hidden = false;
+    });
+    document.getElementById('retryVideo').addEventListener('click', startVideo);
+    closeButton.addEventListener('click', closeVideo);
+    modal.addEventListener('click', event => {
+      if (event.target === modal) closeVideo();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && activeCard) closeVideo();
+    });
     renderWorks();
   </script>
 <script>

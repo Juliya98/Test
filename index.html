@@ -192,10 +192,22 @@
       .quote-note{max-width:none}
     }
 
+    #pricing{padding:clamp(54px,7vw,86px) 0;scroll-margin-top:68px;border-top:1px solid var(--line);background:var(--bg)}
+    .pricing-head{margin-bottom:26px}
+    .pricing-head h2{margin:10px 0 0;font-size:clamp(38px,5.5vw,68px);font-weight:400;line-height:1.04;letter-spacing:-.04em}
+    .pricing-head h2 em{color:var(--accent);font-weight:400}
+    .pricing-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .pricing-card{min-width:0;padding:clamp(20px,3vw,34px);border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+    .pricing-card h3{margin:0;font-size:clamp(25px,3vw,34px);font-weight:400;line-height:1.12}
+    .pricing-card .pricing-price{margin:16px 0 12px;color:var(--accent);font-size:clamp(22px,3.2vw,32px);font-weight:600;line-height:1.15}
+    .pricing-card p,.pricing-terms{margin:0;color:var(--muted);font-size:15px;line-height:1.65}
+    .pricing-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px;margin-top:22px}
+    .pricing-terms{flex:1 1 36ch;max-width:70ch}
+    @media(max-width:640px){.pricing-grid{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
-  <header><div class="wrap"><nav><a class="brand" href="#top"><span class="brand-mark">Ю</span><span>YULIA / UGC</span></a><div class="nav-links"><a href="#works">Ролики</a><a href="#about">Обо мне</a><a href="#formats">Как работаю</a></div><a class="nav-contact" href="#contact">Написать</a></nav></div></header>
+  <header><div class="wrap"><nav><a class="brand" href="#top"><span class="brand-mark">Ю</span><span>YULIA / UGC</span></a><div class="nav-links"><a href="#works">Ролики</a><a href="#pricing">Стоимость</a><a href="#about">Обо мне</a><a href="#formats">Как работаю</a></div><a class="nav-contact" href="#contact">Написать</a></nav></div></header>
   <main id="top">
     <section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><div class="eyebrow">UGC creator · fashion & beauty</div><h1>Снимаю то, что<br>сама хочу<br>увидеть <span>перед<br>покупкой.</span></h1><p class="hero-lead">Создаю UGC для fashion- и beauty-брендов: нахожу понятную идею, пишу живой сценарий и собираю ролик от съёмки до финального монтажа.</p><div class="hero-points"><span class="pill">идея → готовый ролик</span><span class="pill">работа по ТЗ</span><span class="pill">живой текст</span><span class="pill">правки</span><span class="pill">AI-инструменты</span></div><div class="hero-actions"><a class="btn primary" href="#works">Смотреть ролики ↓</a><a class="btn" href="#contact">Обсудить задачу</a></div></div><div class="hero-photo"><img id="heroImage" src="./assets/images/hero-yulia-cover-20260921.png" alt="Юлия — QA, UGC и life" width="1025" height="1535" fetchpriority="high" loading="eager" decoding="async" onload="this.style.opacity='1'"></div></div></section>
     <div class="divider"></div>
@@ -252,6 +264,31 @@
       </div>
       <div class="portfolio-more" id="portfolioMore"><button class="show-more" id="showMoreWorks" type="button" aria-controls="portfolioGrid" aria-expanded="false">Показать ещё 9</button></div>
     </div></section>
+    <section class="content" id="pricing" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <div class="pricing-head">
+          <div class="eyebrow">Форматы и стоимость</div>
+          <h2 id="pricing-title">Один ролик <em>или серия</em></h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <h3>1 UGC-ролик</h3>
+            <p class="pricing-price">от 4&nbsp;000&nbsp;₽</p>
+            <p>Чтобы показать новинку или протестировать одну идею.</p>
+          </article>
+          <article class="pricing-card">
+            <h3>3 UGC-ролика</h3>
+            <p class="pricing-price">от 10&nbsp;500&nbsp;₽</p>
+            <p>Три разных видео для одного продукта. Например, для одежды: примерка, три образа с одной вещью и ролик с деталями.</p>
+          </article>
+        </div>
+        <div class="pricing-footer">
+          <p class="pricing-terms">В стоимость входят сценарий, съёмка, монтаж и один раунд небольших правок. Исходники и использование в платной рекламе обсуждаются отдельно.</p>
+          <a class="btn primary" href="https://t.me/amoreun">Написать в Telegram</a>
+        </div>
+      </div>
+    </section>
+
     <section class="content about" id="about"><div class="wrap about-shell">
       <div class="about-kicker"><span>02 / ОБО МНЕ</span><span>UGC-КРЕАТОР С СИСТЕМНЫМ ПОДХОДОМ</span></div>
       <div class="about-grid">
